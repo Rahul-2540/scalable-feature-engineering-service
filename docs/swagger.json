@@ -1,0 +1,33 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "Feature Engineering Service API",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/features": {
+      "post": {
+        "summary": "Compute features",
+        "description": "Accepts JSON input and computes predefined features",
+        "parameters": [
+          {
+            "in": "body",
+            "name": "body",
+            "required": true,
+            "schema": {
+              "type": "object"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          },
+          "400": {
+            "description": "Invalid input"
+          }
+        }
+      }
+    }
+  }
+}
